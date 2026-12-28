@@ -1,0 +1,26 @@
+{
+  "source": "Earth.zip / saved player NBT",
+  "live": false,
+  "mode": "saved_world",
+  "world": "New World",
+  "minecraft": "1.21.1",
+  "projection": "web-mercator-v1",
+  "metresPerBlock": 1.009961797177427,
+  "lastWorldSave": "2026-12-28T18:15:04.830000+00:00",
+  "motd": "New World — saved data (not live)",
+  "players": [
+    {
+      "name": "RAFAELASAFE",
+      "lat": -8.05401,
+      "lon": -34.88132,
+      "x": -3844670.9475311227,
+      "y": 103.12616351440177,
+      "z": 890663.2259660038,
+      "dimension": "earthplatform:cubic",
+      "status": "saved",
+      "online": null
+    }
+  ],
+  "warps": [],
+  "warpsVerified": false
+}
